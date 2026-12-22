@@ -1,4 +1,4 @@
-# nat-quant: Thai equity alpha (QuantCU Final Project, Theme C)
+# quant-2026-quality-signal: Thai equity alpha (QuantCU Final Project, Theme C)
 
 A long-only Thai stock signal benchmarked to the SET100 TRI.
 Signal: **Quality** (ROE TTM + sector-relative D/E). Comparison signal: **3-month reversal**.
@@ -14,7 +14,7 @@ Rebalanced quarterly on a point-in-time top-100-by-market-cap universe that incl
 Requires Python 3.13. Everything runs offline from the CSVs in `data/raw/`.
 
 ```
-git clone https://github.com/nnatlry/Nat-Quant.git && cd Nat-Quant
+git clone https://github.com/nnatlry/quant-2026-quality-signal.git && cd quant-2026-quality-signal
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ./run_all.sh
